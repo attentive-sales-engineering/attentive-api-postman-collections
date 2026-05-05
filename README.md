@@ -8,8 +8,8 @@ This repo contains Attentive API Postman Collections in json format.
 ## Instructions for using in Postman
 
 1. Download and import the Postman Collections by clicking the following links:
-   - [Attentive REST API](https://app.getpostman.com/run-collection/24320149-bc0db337-4f59-4c71-af0c-10cbf508bf63?action=collection%2Ffork&collection-url=entityId%3D24320149-bc0db337-4f59-4c71-af0c-10cbf508bf63%26entityType%3Dcollection%26workspaceId%3D779a6b8f-cf0f-43cd-a280-af5fcbb64f2c)
-   - [Attentive GraphQL API](https://app.getpostman.com/run-collection/24320149-0f0e96d4-db01-433d-a34f-f1eb2510f63d?action=collection%2Ffork&collection-url=entityId%3D24320149-0f0e96d4-db01-433d-a34f-f1eb2510f63d%26entityType%3Dcollection%26workspaceId%3D779a6b8f-cf0f-43cd-a280-af5fcbb64f2c)
+   - [Attentive REST API](/Attentive%20REST%20API.postman_collection.json)
+   - [Attentive GraphQL API](/Attentive%20GraphQL%20API.postman_collection.json)
 2. In Postman, click on the Environments tab in the left sidebar and create environment variables to use for testing:
    1. `phone` - Your mobile phone number in E.164 format (e.g. `+12065551212`). Required for most API calls.
    2. `email` - Your email address. Optional for most API calls.
